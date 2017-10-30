@@ -7,7 +7,7 @@ Aprender viviendo para reinventarse en la realidad.
 ## cómo vincularte
 * Telegram https://t.me/joinchat/AAAAAEN_7QKhWd5wmZvGDg
 * Consider it. https://dinerolab.consider.it
-* github https://github.com/dinerolab/dinerolab/wiki
+* Github https://github.com/dinerolab/dinerolab/wiki
 
 # DAO
 El laboratorio de dinero es una DAO en Aragon. Pronto te contaremos cómo ser parte.

@@ -3,3 +3,11 @@
 Es un Sanbbox para que cada persona pueda vivir los temas actuales en criptomonedas blockchain y sistemas de governanza.
 
 Aprender viviendo para reinventarse en la realidad.
+
+## cómo vincularte
+* Telegram https://t.me/joinchat/AAAAAEN_7QKhWd5wmZvGDg
+* Consider it. dinerolab.consider.it
+* github https://github.com/dinerolab/dinerolab/wiki
+
+# DAO
+El laboratorio de dinero es una DAO en Aragon. Pronto te contaremos cómo ser parte.

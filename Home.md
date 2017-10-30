@@ -6,7 +6,7 @@ Aprender viviendo para reinventarse en la realidad.
 
 ## cómo vincularte
 * Telegram https://t.me/joinchat/AAAAAEN_7QKhWd5wmZvGDg
-* Consider it. dinerolab.consider.it
+* Consider it. https://dinerolab.consider.it
 * github https://github.com/dinerolab/dinerolab/wiki
 
 # DAO

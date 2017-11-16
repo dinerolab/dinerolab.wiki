@@ -11,3 +11,9 @@ Aprender viviendo para reinventarse en la realidad.
 
 # DAO
 El laboratorio de dinero es una DAO en Aragon. Pronto te contaremos cómo ser parte.
+
+Algunos links interesantes y para aprender
+* http://www.blockchaindemo.io/
+* learn.insideblockcha.in
+* https://www.invisionapp.com/blog/user-experience-blockchain/
+

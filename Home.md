@@ -16,4 +16,5 @@ Algunos links interesantes y para aprender
 * http://www.blockchaindemo.io/
 * learn.insideblockcha.in
 * https://www.invisionapp.com/blog/user-experience-blockchain/
+* https://medium.com/founder-playbook/67-blockchain-articles-whitepapers-that-shaped-crypto-into-what-it-is-today-c538facfceb9
 
